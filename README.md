@@ -15,6 +15,7 @@
 | [0001-two-sum](https://github.com/Dhanusri001/Leetcode/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/Dhanusri001/Leetcode/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Dhanusri001/Leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0242-valid-anagram](https://github.com/Dhanusri001/Leetcode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Dhanusri001/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Dhanusri001/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Linked List
@@ -38,10 +39,12 @@
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Dhanusri001/Leetcode/tree/master/0049-group-anagrams) |
+| [0242-valid-anagram](https://github.com/Dhanusri001/Leetcode/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/Dhanusri001/Leetcode/tree/master/0049-group-anagrams) |
+| [0242-valid-anagram](https://github.com/Dhanusri001/Leetcode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Dhanusri001/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Union-Find
 |  |
