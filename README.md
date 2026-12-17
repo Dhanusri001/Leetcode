@@ -17,6 +17,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/Dhanusri001/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0242-valid-anagram](https://github.com/Dhanusri001/Leetcode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Dhanusri001/Leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0387-first-unique-character-in-a-string](https://github.com/Dhanusri001/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Dhanusri001/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Dhanusri001/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Linked List
@@ -35,6 +36,7 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Dhanusri001/Leetcode/tree/master/0347-top-k-frequent-elements) |
+| [0387-first-unique-character-in-a-string](https://github.com/Dhanusri001/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Dhanusri001/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Dhanusri001/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## String
@@ -42,6 +44,7 @@
 | ------- |
 | [0049-group-anagrams](https://github.com/Dhanusri001/Leetcode/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Dhanusri001/Leetcode/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/Dhanusri001/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Dhanusri001/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [2299-strong-password-checker-ii](https://github.com/Dhanusri001/Leetcode/tree/master/2299-strong-password-checker-ii) |
 ## Sorting
@@ -73,4 +76,8 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Dhanusri001/Leetcode/tree/master/0347-top-k-frequent-elements) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/Dhanusri001/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
