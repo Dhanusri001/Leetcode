@@ -19,6 +19,7 @@
 | [0347-top-k-frequent-elements](https://github.com/Dhanusri001/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/Dhanusri001/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Dhanusri001/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Dhanusri001/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Dhanusri001/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Linked List
 |  |
@@ -46,6 +47,7 @@
 | [0242-valid-anagram](https://github.com/Dhanusri001/Leetcode/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/Dhanusri001/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Dhanusri001/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Dhanusri001/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2299-strong-password-checker-ii](https://github.com/Dhanusri001/Leetcode/tree/master/2299-strong-password-checker-ii) |
 ## Sorting
 |  |
