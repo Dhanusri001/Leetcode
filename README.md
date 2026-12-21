@@ -11,6 +11,7 @@
 | [0287-find-the-duplicate-number](https://github.com/Dhanusri001/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0347-top-k-frequent-elements](https://github.com/Dhanusri001/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Dhanusri001/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0922-sort-array-by-parity-ii](https://github.com/Dhanusri001/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Dhanusri001/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Hash Table
 |  |
@@ -61,6 +62,7 @@
 | [0347-top-k-frequent-elements](https://github.com/Dhanusri001/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Dhanusri001/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0451-sort-characters-by-frequency](https://github.com/Dhanusri001/Leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0922-sort-array-by-parity-ii](https://github.com/Dhanusri001/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 ## Union-Find
 |  |
 | ------- |
@@ -93,6 +95,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Dhanusri001/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0287-find-the-duplicate-number](https://github.com/Dhanusri001/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Dhanusri001/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [0922-sort-array-by-parity-ii](https://github.com/Dhanusri001/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 ## Binary Search
 |  |
 | ------- |
