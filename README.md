@@ -14,6 +14,7 @@
 | [0561-array-partition](https://github.com/Dhanusri001/Leetcode/tree/master/0561-array-partition) |
 | [0922-sort-array-by-parity-ii](https://github.com/Dhanusri001/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/Dhanusri001/Leetcode/tree/master/0976-largest-perimeter-triangle) |
+| [1051-height-checker](https://github.com/Dhanusri001/Leetcode/tree/master/1051-height-checker) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Dhanusri001/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Hash Table
 |  |
@@ -68,6 +69,7 @@
 | [0561-array-partition](https://github.com/Dhanusri001/Leetcode/tree/master/0561-array-partition) |
 | [0922-sort-array-by-parity-ii](https://github.com/Dhanusri001/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/Dhanusri001/Leetcode/tree/master/0976-largest-perimeter-triangle) |
+| [1051-height-checker](https://github.com/Dhanusri001/Leetcode/tree/master/1051-height-checker) |
 ## Union-Find
 |  |
 | ------- |
@@ -127,6 +129,7 @@
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/Dhanusri001/Leetcode/tree/master/0561-array-partition) |
+| [1051-height-checker](https://github.com/Dhanusri001/Leetcode/tree/master/1051-height-checker) |
 ## Quicksort
 |  |
 | ------- |
@@ -135,4 +138,8 @@
 |  |
 | ------- |
 | [0976-largest-perimeter-triangle](https://github.com/Dhanusri001/Leetcode/tree/master/0976-largest-perimeter-triangle) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/Dhanusri001/Leetcode/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
