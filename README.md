@@ -16,6 +16,7 @@
 | [0976-largest-perimeter-triangle](https://github.com/Dhanusri001/Leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1051-height-checker](https://github.com/Dhanusri001/Leetcode/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Dhanusri001/Leetcode/tree/master/1122-relative-sort-array) |
+| [1331-rank-transform-of-an-array](https://github.com/Dhanusri001/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Dhanusri001/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Hash Table
 |  |
@@ -29,6 +30,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/Dhanusri001/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Dhanusri001/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [1122-relative-sort-array](https://github.com/Dhanusri001/Leetcode/tree/master/1122-relative-sort-array) |
+| [1331-rank-transform-of-an-array](https://github.com/Dhanusri001/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Dhanusri001/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Dhanusri001/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Linked List
@@ -73,6 +75,7 @@
 | [0976-largest-perimeter-triangle](https://github.com/Dhanusri001/Leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1051-height-checker](https://github.com/Dhanusri001/Leetcode/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Dhanusri001/Leetcode/tree/master/1122-relative-sort-array) |
+| [1331-rank-transform-of-an-array](https://github.com/Dhanusri001/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 ## Union-Find
 |  |
 | ------- |
