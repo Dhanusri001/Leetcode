@@ -8,6 +8,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Dhanusri001/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0049-group-anagrams](https://github.com/Dhanusri001/Leetcode/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Dhanusri001/Leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0219-contains-duplicate-ii](https://github.com/Dhanusri001/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0287-find-the-duplicate-number](https://github.com/Dhanusri001/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0347-top-k-frequent-elements](https://github.com/Dhanusri001/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Dhanusri001/Leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -25,6 +26,7 @@
 | [0001-two-sum](https://github.com/Dhanusri001/Leetcode/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/Dhanusri001/Leetcode/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Dhanusri001/Leetcode/tree/master/0128-longest-consecutive-sequence) |
+| [0219-contains-duplicate-ii](https://github.com/Dhanusri001/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/Dhanusri001/Leetcode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/Dhanusri001/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Dhanusri001/Leetcode/tree/master/0349-intersection-of-two-arrays) |
@@ -164,4 +166,8 @@
 |  |
 | ------- |
 | [0566-reshape-the-matrix](https://github.com/Dhanusri001/Leetcode/tree/master/0566-reshape-the-matrix) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/Dhanusri001/Leetcode/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
