@@ -12,6 +12,7 @@
 | [0347-top-k-frequent-elements](https://github.com/Dhanusri001/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Dhanusri001/Leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0561-array-partition](https://github.com/Dhanusri001/Leetcode/tree/master/0561-array-partition) |
+| [0566-reshape-the-matrix](https://github.com/Dhanusri001/Leetcode/tree/master/0566-reshape-the-matrix) |
 | [0922-sort-array-by-parity-ii](https://github.com/Dhanusri001/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/Dhanusri001/Leetcode/tree/master/0976-largest-perimeter-triangle) |
 | [1051-height-checker](https://github.com/Dhanusri001/Leetcode/tree/master/1051-height-checker) |
@@ -151,4 +152,12 @@
 | ------- |
 | [1051-height-checker](https://github.com/Dhanusri001/Leetcode/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Dhanusri001/Leetcode/tree/master/1122-relative-sort-array) |
+## Matrix
+|  |
+| ------- |
+| [0566-reshape-the-matrix](https://github.com/Dhanusri001/Leetcode/tree/master/0566-reshape-the-matrix) |
+## Simulation
+|  |
+| ------- |
+| [0566-reshape-the-matrix](https://github.com/Dhanusri001/Leetcode/tree/master/0566-reshape-the-matrix) |
 <!---LeetCode Topics End-->
