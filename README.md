@@ -39,6 +39,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Dhanusri001/Leetcode/tree/master/0002-add-two-numbers) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Dhanusri001/Leetcode/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0203-remove-linked-list-elements](https://github.com/Dhanusri001/Leetcode/tree/master/0203-remove-linked-list-elements) |
 ## Math
 |  |
 | ------- |
@@ -48,6 +49,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Dhanusri001/Leetcode/tree/master/0002-add-two-numbers) |
+| [0203-remove-linked-list-elements](https://github.com/Dhanusri001/Leetcode/tree/master/0203-remove-linked-list-elements) |
 ## Counting
 |  |
 | ------- |
