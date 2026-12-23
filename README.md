@@ -49,6 +49,7 @@
 | ------- |
 | [0002-add-two-numbers](https://github.com/Dhanusri001/Leetcode/tree/master/0002-add-two-numbers) |
 | [0976-largest-perimeter-triangle](https://github.com/Dhanusri001/Leetcode/tree/master/0976-largest-perimeter-triangle) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/Dhanusri001/Leetcode/tree/master/2269-find-the-k-beauty-of-a-number) |
 ## Recursion
 |  |
 | ------- |
@@ -69,6 +70,7 @@
 | [0387-first-unique-character-in-a-string](https://github.com/Dhanusri001/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Dhanusri001/Leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Dhanusri001/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/Dhanusri001/Leetcode/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2299-strong-password-checker-ii](https://github.com/Dhanusri001/Leetcode/tree/master/2299-strong-password-checker-ii) |
 ## Sorting
 |  |
@@ -173,4 +175,5 @@
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Dhanusri001/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Dhanusri001/Leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/Dhanusri001/Leetcode/tree/master/2269-find-the-k-beauty-of-a-number) |
 <!---LeetCode Topics End-->
