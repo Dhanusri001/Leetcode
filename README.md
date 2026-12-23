@@ -19,6 +19,7 @@
 | [1051-height-checker](https://github.com/Dhanusri001/Leetcode/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Dhanusri001/Leetcode/tree/master/1122-relative-sort-array) |
 | [1331-rank-transform-of-an-array](https://github.com/Dhanusri001/Leetcode/tree/master/1331-rank-transform-of-an-array) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Dhanusri001/Leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Dhanusri001/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Hash Table
 |  |
@@ -83,6 +84,7 @@
 | [1051-height-checker](https://github.com/Dhanusri001/Leetcode/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Dhanusri001/Leetcode/tree/master/1122-relative-sort-array) |
 | [1331-rank-transform-of-an-array](https://github.com/Dhanusri001/Leetcode/tree/master/1331-rank-transform-of-an-array) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Dhanusri001/Leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 ## Union-Find
 |  |
 | ------- |
@@ -170,4 +172,5 @@
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Dhanusri001/Leetcode/tree/master/0219-contains-duplicate-ii) |
+| [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Dhanusri001/Leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 <!---LeetCode Topics End-->
