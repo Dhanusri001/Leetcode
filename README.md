@@ -37,6 +37,7 @@
 | [1122-relative-sort-array](https://github.com/Dhanusri001/Leetcode/tree/master/1122-relative-sort-array) |
 | [1331-rank-transform-of-an-array](https://github.com/Dhanusri001/Leetcode/tree/master/1331-rank-transform-of-an-array) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Dhanusri001/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
+| [2405-optimal-partition-of-string](https://github.com/Dhanusri001/Leetcode/tree/master/2405-optimal-partition-of-string) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Dhanusri001/Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Linked List
 |  |
@@ -74,6 +75,7 @@
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Dhanusri001/Leetcode/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2299-strong-password-checker-ii](https://github.com/Dhanusri001/Leetcode/tree/master/2299-strong-password-checker-ii) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Dhanusri001/Leetcode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+| [2405-optimal-partition-of-string](https://github.com/Dhanusri001/Leetcode/tree/master/2405-optimal-partition-of-string) |
 ## Sorting
 |  |
 | ------- |
@@ -144,6 +146,7 @@
 | ------- |
 | [0561-array-partition](https://github.com/Dhanusri001/Leetcode/tree/master/0561-array-partition) |
 | [0976-largest-perimeter-triangle](https://github.com/Dhanusri001/Leetcode/tree/master/0976-largest-perimeter-triangle) |
+| [2405-optimal-partition-of-string](https://github.com/Dhanusri001/Leetcode/tree/master/2405-optimal-partition-of-string) |
 ## Counting Sort
 |  |
 | ------- |
