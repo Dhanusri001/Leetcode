@@ -72,6 +72,7 @@
 | [1796-second-largest-digit-in-a-string](https://github.com/Dhanusri001/Leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Dhanusri001/Leetcode/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2299-strong-password-checker-ii](https://github.com/Dhanusri001/Leetcode/tree/master/2299-strong-password-checker-ii) |
+| [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Dhanusri001/Leetcode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 ## Sorting
 |  |
 | ------- |
@@ -176,4 +177,5 @@
 | [0219-contains-duplicate-ii](https://github.com/Dhanusri001/Leetcode/tree/master/0219-contains-duplicate-ii) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Dhanusri001/Leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Dhanusri001/Leetcode/tree/master/2269-find-the-k-beauty-of-a-number) |
+| [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Dhanusri001/Leetcode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
 <!---LeetCode Topics End-->
