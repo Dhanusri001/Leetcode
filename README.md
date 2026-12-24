@@ -16,6 +16,7 @@
 | [0566-reshape-the-matrix](https://github.com/Dhanusri001/Leetcode/tree/master/0566-reshape-the-matrix) |
 | [0922-sort-array-by-parity-ii](https://github.com/Dhanusri001/Leetcode/tree/master/0922-sort-array-by-parity-ii) |
 | [0976-largest-perimeter-triangle](https://github.com/Dhanusri001/Leetcode/tree/master/0976-largest-perimeter-triangle) |
+| [1004-max-consecutive-ones-iii](https://github.com/Dhanusri001/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1051-height-checker](https://github.com/Dhanusri001/Leetcode/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Dhanusri001/Leetcode/tree/master/1122-relative-sort-array) |
 | [1331-rank-transform-of-an-array](https://github.com/Dhanusri001/Leetcode/tree/master/1331-rank-transform-of-an-array) |
@@ -129,6 +130,7 @@
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/Dhanusri001/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Dhanusri001/Leetcode/tree/master/0349-intersection-of-two-arrays) |
+| [1004-max-consecutive-ones-iii](https://github.com/Dhanusri001/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -179,7 +181,12 @@
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/Dhanusri001/Leetcode/tree/master/0219-contains-duplicate-ii) |
+| [1004-max-consecutive-ones-iii](https://github.com/Dhanusri001/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1984-minimum-difference-between-highest-and-lowest-of-k-scores](https://github.com/Dhanusri001/Leetcode/tree/master/1984-minimum-difference-between-highest-and-lowest-of-k-scores) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/Dhanusri001/Leetcode/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/Dhanusri001/Leetcode/tree/master/2379-minimum-recolors-to-get-k-consecutive-black-blocks) |
+## Prefix Sum
+|  |
+| ------- |
+| [1004-max-consecutive-ones-iii](https://github.com/Dhanusri001/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 <!---LeetCode Topics End-->
